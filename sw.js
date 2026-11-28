@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'daily-countdown-v5';
+const CACHE_VERSION = 'daily-countdown-v8';
 const APP_SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 const FONT_CACHE = `${CACHE_VERSION}-fonts`;
