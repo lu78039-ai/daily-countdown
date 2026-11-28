@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'daily-countdown-v2';
+const CACHE_VERSION = 'daily-countdown-v3';
 const APP_SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 const FONT_CACHE = `${CACHE_VERSION}-fonts`;
@@ -7,6 +7,7 @@ const PRECACHE_RELATIVE_PATHS = [
   './',
   './index.html',
   './manifest.json',
+  './backgrounds/anime-sky.svg',
   './icons/app-icon.svg',
   './icons/apple-touch-icon.png',
   './icons/icon-192.png',

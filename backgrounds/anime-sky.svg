@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <!-- 青春動漫晴空到粉橘地平線漸層 -->
+    <linearGradient id="animeSky" x1="0%" y1="0%" x2="18%" y2="100%">
+      <stop offset="0%" stop-color="#3FA9F5" />
+      <stop offset="38%" stop-color="#7FD3FF" />
+      <stop offset="72%" stop-color="#FFE4C9" />
+      <stop offset="100%" stop-color="#FFC7D6" />
+    </linearGradient>
+
+    <!-- 陽光斜射光暈 -->
+    <radialGradient id="sunBloom" cx="82%" cy="16%" r="48%">
+      <stop offset="0%" stop-color="#FFFDF0" stop-opacity="0.92" />
+      <stop offset="32%" stop-color="#FFE699" stop-opacity="0.52" />
+      <stop offset="70%" stop-color="#FFB8C8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- 動漫立體雲朵光影 -->
+    <linearGradient id="cloudLit" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="68%" stop-color="#FFF4EC" />
+      <stop offset="100%" stop-color="#D7E7FA" />
+    </linearGradient>
+
+    <linearGradient id="cloudShadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C6DCF7" stop-opacity="0.88" />
+      <stop offset="100%" stop-color="#9EBCE6" stop-opacity="0.72" />
+    </linearGradient>
+
+    <!-- 遠景山丘與微光薄霧 -->
+    <linearGradient id="hillBack" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7EA6D8" stop-opacity="0.62" />
+      <stop offset="100%" stop-color="#9B8EC7" stop-opacity="0.45" />
+    </linearGradient>
+
+    <linearGradient id="hillFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6E99C7" stop-opacity="0.58" />
+      <stop offset="100%" stop-color="#8C7BB8" stop-opacity="0.48" />
+    </linearGradient>
+
+    <!-- 斜向光束 -->
+    <linearGradient id="lightBeam" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42" />
+      <stop offset="65%" stop-color="#FFF5D6" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- 1. 晴空底層 -->
+  <rect width="1440" height="900" fill="url(#animeSky)" />
+  <rect width="1440" height="900" fill="url(#sunBloom)" />
+
+  <!-- 2. 青春陽光斜射光束 -->
+  <polygon points="1080,0 1290,0 760,900 480,900" fill="url(#lightBeam)" />
+  <polygon points="1310,0 1440,0 1440,140 990,900 840,900" fill="url(#lightBeam)" opacity="0.75" />
+
+  <!-- 3. 動漫光暈鏡頭光斑（Lens Flare） -->
+  <circle cx="1182" cy="144" r="62" fill="#FFFDF4" opacity="0.88" />
+  <circle cx="1182" cy="144" r="108" fill="#FFE7A8" opacity="0.34" />
+  <circle cx="980" cy="274" r="36" fill="#FFFFFF" opacity="0.24" />
+  <circle cx="886" cy="340" r="18" fill="#FFD1E0" opacity="0.42" />
+  <circle cx="772" cy="422" r="52" fill="#FFF2C2" opacity="0.18" />
+
+  <!-- 4. 左側大型積雨雲（新海誠風明亮高光＋柔藍陰影） -->
+  <g>
+    <path d="M-80 650 Q20 510 150 535 Q215 415 350 445 Q455 370 555 465 Q645 480 660 580 Q715 610 695 685 L-80 685 Z" fill="url(#cloudShadow)" />
+    <path d="M-60 635 Q35 495 162 522 Q232 400 364 432 Q462 362 552 456 Q632 475 642 566 Q685 592 668 656 L-60 656 Z" fill="url(#cloudLit)" />
+    <ellipse cx="348" cy="462" rx="92" ry="52" fill="#FFFFFF" opacity="0.7" />
+    <ellipse cx="182" cy="542" rx="76" ry="40" fill="#FFFFFF" opacity="0.6" />
+  </g>
+
+  <!-- 5. 右側蓬鬆高空雲層 -->
+  <g>
+    <path d="M870 675 Q955 565 1068 585 Q1138 455 1272 480 Q1365 408 1480 470 L1480 695 L870 695 Z" fill="url(#cloudShadow)" />
+    <path d="M895 660 Q972 550 1080 572 Q1152 442 1280 468 Q1372 398 1480 458 L1480 675 L895 675 Z" fill="url(#cloudLit)" />
+    <ellipse cx="1264" cy="496" rx="88" ry="46" fill="#FFFFFF" opacity="0.72" />
+  </g>
+
+  <!-- 6. 高空細長卷雲與飛機雲線 -->
+  <path d="M80 186 Q440 120 820 158" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.58" />
+  <path d="M95 198 Q445 138 780 172" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" opacity="0.38" />
+  <ellipse cx="300" cy="248" rx="130" ry="18" fill="#FFFFFF" opacity="0.45" />
+  <ellipse cx="720" cy="212" rx="110" ry="14" fill="#FFFFFF" opacity="0.4" />
+
+  <!-- 7. 遠方柔和山稜與青春剪影 -->
+  <path d="M0 742 Q260 645 550 720 Q880 795 1170 688 Q1320 640 1440 678 L1440 900 L0 900 Z" fill="url(#hillBack)" />
+  <path d="M0 804 Q320 735 670 795 Q1020 855 1440 755 L1440 900 L0 900 Z" fill="url(#hillFront)" />
+
+  <!-- 8. 活潑動漫四角星芒（Sparkles） -->
+  <g fill="#FFFFFF" opacity="0.92">
+    <path d="M210 132 L216 148 L232 154 L216 160 L210 176 L204 160 L188 154 L204 148 Z" />
+    <path d="M560 98 L564 109 L575 113 L564 117 L560 128 L556 117 L545 113 L556 109 Z" opacity="0.82" />
+    <path d="M936 168 L941 182 L955 187 L941 192 L936 206 L931 192 L917 187 L931 182 Z" />
+    <path d="M1326 276 L1330 288 L1342 292 L1330 296 L1326 308 L1322 296 L1310 292 L1322 288 Z" opacity="0.88" />
+    <path d="M412 316 L415 324 L423 327 L415 330 L412 338 L409 330 L401 327 L409 324 Z" opacity="0.78" />
+  </g>
+
+  <!-- 9. 飄浮櫻花瓣與彩色青春粒子 -->
+  <g opacity="0.82">
+    <path d="M162 320 C172 308 188 312 184 326 C178 336 164 334 162 320 Z" fill="#FFB3C6" transform="rotate(-18 172 322)" />
+    <path d="M652 284 C664 270 682 276 676 292 C668 304 654 300 652 284 Z" fill="#FFC2D4" transform="rotate(24 664 286)" />
+    <path d="M1078 362 C1088 350 1104 354 1099 368 C1092 378 1080 375 1078 362 Z" fill="#FFA8BF" transform="rotate(-32 1088 364)" />
+    <path d="M312 612 C324 598 340 604 335 618 C328 628 314 624 312 612 Z" fill="#FFD0DF" transform="rotate(15 322 612)" />
+    <path d="M1230 618 C1242 606 1258 612 1252 626 C1245 636 1232 632 1230 618 Z" fill="#FFB7CB" transform="rotate(-22 1240 620)" />
+    <path d="M845 536 C854 526 868 530 864 542 C858 550 847 547 845 536 Z" fill="#FFE0B5" transform="rotate(35 854 538)" />
+  </g>
+</svg>
