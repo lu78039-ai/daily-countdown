@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="日日・倒數 App 圖示">
+  <defs>
+    <radialGradient id="morningGlow" cx="76%" cy="22%" r="68%">
+      <stop offset="0%" stop-color="#D98A6C" stop-opacity="0.24" />
+      <stop offset="52%" stop-color="#7A9A82" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="mistGlow" cx="18%" cy="84%" r="58%">
+      <stop offset="0%" stop-color="#7B96A8" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#FAF8F5" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sunArc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5A286" />
+      <stop offset="100%" stop-color="#D98A6C" />
+    </linearGradient>
+    <clipPath id="calendarClip">
+      <rect x="96" y="116" width="320" height="304" rx="52" />
+    </clipPath>
+  </defs>
+
+  <!-- 溫潤宣紙白底色與晨光漸層 -->
+  <rect width="512" height="512" rx="112" fill="#FAF8F5" />
+  <rect width="512" height="512" rx="112" fill="url(#morningGlow)" />
+  <rect width="512" height="512" rx="112" fill="url(#mistGlow)" />
+
+  <!-- 日曆主體（柔和紙卡與極細暖灰邊框） -->
+  <rect x="96" y="116" width="320" height="304" rx="52" fill="#FFFFFF" fill-opacity="0.94" stroke="#E8E4DD" stroke-width="6" />
+
+  <!-- 日曆頂部莫蘭迪鼠尾草綠橫條 -->
+  <g clip-path="url(#calendarClip)">
+    <rect x="96" y="116" width="320" height="84" fill="#7A9A82" />
+    <!-- 晨光微暈弧線 -->
+    <circle cx="256" cy="368" r="96" fill="#D98A6C" fill-opacity="0.12" />
+    <!-- 晨曦半圓太陽幾何 -->
+    <circle cx="256" cy="356" r="64" fill="url(#sunArc)" />
+    <!-- 簡約地平線與晨光折射線 -->
+    <rect x="96" y="356" width="320" height="68" fill="#FAF8F5" />
+    <line x1="148" y1="356" x2="364" y2="356" stroke="#7A9A82" stroke-width="6" stroke-linecap="round" />
+    <line x1="196" y1="382" x2="316" y2="382" stroke="#7B96A8" stroke-width="5" stroke-linecap="round" stroke-opacity="0.6" />
+  </g>
+
+  <!-- 晨光細微光束幾何 -->
+  <g stroke="#D98A6C" stroke-width="5.5" stroke-linecap="round" stroke-opacity="0.72">
+    <line x1="256" y1="248" x2="256" y2="266" />
+    <line x1="190" y1="274" x2="202" y2="286" />
+    <line x1="322" y1="274" x2="310" y2="286" />
+  </g>
+
+  <!-- 日曆活頁雙環扣 -->
+  <rect x="170" y="88" width="24" height="58" rx="12" fill="#2C302E" />
+  <rect x="318" y="88" width="24" height="58" rx="12" fill="#2C302E" />
+  <circle cx="182" cy="140" r="6" fill="#FAF8F5" />
+  <circle cx="330" cy="140" r="6" fill="#FAF8F5" />
+</svg>
